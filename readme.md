@@ -10,6 +10,7 @@ The project is currently under active development. Tools and features will be ad
 
 - Image Tools – In Development
 - Image Converter – Working Prototype
+- 
 - Audio Tools – Coming Soon
 - Video Tools – Coming Soon
 - PDF Tools – Coming Soon
@@ -18,5 +19,6 @@ The project is currently under active development. Tools and features will be ad
 All tools are designed with simplicity, accessibility and ease of use in mind.
 
 ---
-
 Developed by Enis Baydemir.
+
+<img width="816" height="417" alt="monopoly" src="https://github.com/user-attachments/assets/fc968f3a-4e26-4f7c-b3ab-997211428e88" />
